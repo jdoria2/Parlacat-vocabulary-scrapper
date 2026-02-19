@@ -15,9 +15,9 @@ browser.implicitly_wait(1)
 
 # Login to ParlaCat.com
 user_elem = browser.find_element(By.ID, 'username')
-user_elem.send_keys('jpoleval@gmail.com')
+user_elem.send_keys('')
 password_elem = browser.find_element(By.ID, 'password')
-password_elem.send_keys('Gc7mAJeV%nSAw3#')
+password_elem.send_keys('')
 password_elem.submit()
 print('Logged in to parla.cat')
 print('')
@@ -66,3 +66,4 @@ df = pd.DataFrame(vocab)
 print('It took : ' + str(start-end) + ' seconds to finish')
 df.to_excel('Catalan Vocab B1.xlsx', index=False)
 end = time.time()
+
